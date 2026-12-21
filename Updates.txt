@@ -3,9 +3,14 @@ VGMPlay v0.52.1
 * update NukedOPM to 1.0 (thanks sunkhaskasis)
 * improved VirtualBoy VSU emulation (thanks skyfloogle)
 + added GameBoy core from SameBoy emulator
-* updated NukedOPL3
-* updated ICS2115 (thanks cam900)
+* updated NukedOPL3, BSMT2000
+* updated ICS2115, YMW258 (thanks cam900)
 * improved Atari Lynx emulation (thanks drhelius)
++ add support for per-instance chip configuration (thanks me-when-the-uh)
+* fix program quitting improperly on Linux
+* updated/improve YMF271 emulation (thanks superctr)
+* made resampling more deterministic (thanks Kaens)
+! changed how MSM5205 playback speed works (breaks older MSM5205 VGMs)
 
 VGMPlay v0.52.0
 ---------------
